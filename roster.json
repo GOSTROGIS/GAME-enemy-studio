@@ -574,7 +574,8 @@
       "folio": 21,
       "panel": 3,
       "sourceSha256": "b915fc2e3507b9c3c1099b68b0146493258de0de1e549616b7eedcd971bebfb4",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "cd6cdf3fa284e82a57b1176ad8e5abf7524d4f1aadaad173d929dd9988488261"
     },
     {
       "id": "chapel_echo",
@@ -587,7 +588,8 @@
       "folio": 21,
       "panel": 4,
       "sourceSha256": "b915fc2e3507b9c3c1099b68b0146493258de0de1e549616b7eedcd971bebfb4",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "a7e9da51035668e017e93d49555c463283cfc12c811068373126693f89ecf138"
     },
     {
       "id": "organ_pipe_viper",
@@ -628,7 +630,8 @@
       "folio": 23,
       "panel": 3,
       "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "c5f0e7fa70b61b39eaf031f0380e166500ac2aa283da681be7671bcce3c1092f"
     },
     {
       "id": "cloister_burrower",
@@ -641,7 +644,8 @@
       "folio": 23,
       "panel": 4,
       "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "5ab32bb187b33c64be4d34903975ef6e9ec81dcbe2b4fe5cf78acef8fc2a8368"
     },
     {
       "id": "bell_dust_bat",
@@ -654,7 +658,8 @@
       "folio": 24,
       "panel": 3,
       "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "82db8b8555c11c492d51b3ea94b1eb1d5fea9ccd1e71264dbffa091f63b4c2d2"
     },
     {
       "id": "folio_stalker",
@@ -667,7 +672,8 @@
       "folio": 24,
       "panel": 4,
       "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "4778d070a7ef33a6e1999f77f26a4442bcb7f527be26ee4881ba55877d702f76"
     },
     {
       "id": "pew_rail_ram",
@@ -680,7 +686,8 @@
       "folio": 25,
       "panel": 3,
       "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "0041bcff9f3e5076630e11d873a4dddeeaa18455c79785074b508ec0dcc20db5"
     },
     {
       "id": "chantry_threadworm",
@@ -693,7 +700,8 @@
       "folio": 25,
       "panel": 4,
       "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "d5504770a1adbc0fb752d33da1e20e6f96fccaf118781085dca62d0e72343da2"
     },
     {
       "id": "crust_stepper",
@@ -1070,7 +1078,8 @@
       "folio": 39,
       "panel": 3,
       "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "9c4d98c5c24cda67c84a482fadba726f64370b87c564f308bf86131eb70a7e5f"
     },
     {
       "id": "pulley_widow",
@@ -1083,7 +1092,8 @@
       "folio": 39,
       "panel": 4,
       "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "67715ac3eb6972420592b1b4dc92cf1a25d3b6555114e5b2919127fd632d0fe9"
     },
     {
       "id": "foghorn_wailer",
