@@ -1096,7 +1096,8 @@
       "folio": 40,
       "panel": 3,
       "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "435569aadff87e1382b1bd31de73a0498893d5ef11a10383eaf00cffbb9f72a3"
     },
     {
       "id": "hull_rasp",
@@ -1109,7 +1110,8 @@
       "folio": 40,
       "panel": 4,
       "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "44757109cacc835f7809a38290a2670fbeb66eea7c325df7ab48e776ede4e749"
     },
     {
       "id": "grate_shadow",
@@ -1122,7 +1124,8 @@
       "folio": 41,
       "panel": 3,
       "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "de1069a266a9d0ca0b1d04300e0099fb6d2148724313ad0aa000b44468743886"
     },
     {
       "id": "copper_pipe_crawler",
@@ -1135,7 +1138,8 @@
       "folio": 41,
       "panel": 4,
       "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "e7c7c107e1bd7bed37d905135e64ce7b43a4f0e0f38585dc8181604e646a06dc"
     },
     {
       "id": "mortar_slug",
@@ -1148,7 +1152,8 @@
       "folio": 42,
       "panel": 3,
       "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "c91a92871fb0281fe556a837e6704ef71f8489ce032aec8321b91bc301596b62"
     },
     {
       "id": "sump_jaw",
@@ -1161,7 +1166,8 @@
       "folio": 42,
       "panel": 4,
       "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "7e2b83c19934808dc588ea2d64ab0266b2c3173070de158652eb09d27314316c"
     },
     {
       "id": "mildew_lantern",
@@ -1174,7 +1180,8 @@
       "folio": 43,
       "panel": 3,
       "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "cec57936f64ed4073614e4b71e622058c25357b3a811bc41d47c313c78c332e6"
     },
     {
       "id": "threadbare_mouser",
@@ -1187,7 +1194,8 @@
       "folio": 43,
       "panel": 4,
       "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b",
-      "publicationAtHandoff": "studio candidate"
+      "publicationAtHandoff": "studio candidate",
+      "rearSha256": "a9c5a29920838e27683705cebe4f05ed109d2ef8d325c68d48364777ca28c3b9"
     },
     {
       "id": "slate_vein_skitter",
